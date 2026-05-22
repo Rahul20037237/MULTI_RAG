@@ -1,0 +1,7 @@
+react
+react-dom
+tsx
+react-router-dom
+@testing-library/react
+@testing-library/jest-dom
+tailwindcss

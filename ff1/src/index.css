@@ -1,0 +1,25 @@
+@import url("https://fonts.googleapis.com/css2?family=Tektur:wght@400;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color70: #ddeb9d;
+  --color15: #a0c878;
+  --color10: #143d60;
+  --color5: #eb5b00;
+}
+html,
+body {
+  color: var(--color10);
+  width: 100%;
+  height: 100%;
+  background-color: var(--color70);
+  overflow-x: hidden;
+}
+body {
+  font-family: "Tektur", sans-serif;
+}
+#iu {
+  color: var(--color5);
+}
